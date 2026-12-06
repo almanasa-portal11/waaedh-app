@@ -1,0 +1,27 @@
+name: waaedhapp
+description: تطبيق أسامة الواعظ
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.9.40
+  just_audio_background: ^0.0.1-beta.13
+  http: ^1.2.0
+  path_provider: ^2.1.0
+  shared_preferences: ^2.2.0
+  permission_handler: ^11.3.0
+  google_fonts: ^6.2.1
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/osama.jpg
+    - assets/osama-sm.jpg
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon.png
